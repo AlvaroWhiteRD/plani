@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "mate_eq_1797908841735",
+    "subject": "Matemáticas",
+    "grades": [],
+    "question": "",
+    "answer": "Procedimiento:\nEcuación: 2x + 17 = 37\nAgrupamos: 2x = 20\nDespejamos: x = 20 ÷ 2 = 10\nComprobación: 2 × 10 + 17 = 37 ✓",
+    "keywords": [
+      "matemáticas",
+      "álgebra",
+      "ecuación",
+      "x",
+      "problema"
+    ],
+    "source": "Síntesis PlanificaRD",
+    "reviewed": true,
+    "priority": 4,
+    "related": [],
+    "downloadedAt": "2026-12-22T03:07:21.736Z"
+  },
+  {
+    "id": "syn_wiki_en_chemistry_1797906359922_0_1797906359922",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Chemistry?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Chemistry is Scientific study of matter's behavior and properties .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.",
+    "keywords": [
+      "chemistry",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:25:59.922Z",
+    "derivedFrom": "wiki_en_chemistry_1797906359922"
+  },
+  {
+    "id": "syn_wiki_en_chemistry_1797906359922_1_1797906359922",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Chemistry con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Chemistry is Scientific study of matter's behavior and properties .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.",
+    "keywords": [
+      "chemistry",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:25:59.922Z",
+    "derivedFrom": "wiki_en_chemistry_1797906359922"
+  },
+  {
+    "id": "syn_wiki_en_chemistry_1797906359922_2_1797906359922",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Chemistry en la educación?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Chemistry is Scientific study of matter's behavior and properties .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.",
+    "keywords": [
+      "chemistry",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:25:59.922Z",
+    "derivedFrom": "wiki_en_chemistry_1797906359922"
+  },
+  {
+    "id": "syn_wiki_en_chemistry_1797906359922_3_1797906359922",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Chemistry.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Chemistry is Scientific study of matter's behavior and properties .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.",
+    "keywords": [
+      "chemistry",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:25:59.922Z",
+    "derivedFrom": "wiki_en_chemistry_1797906359922"
+  },
+  {
+    "id": "syn_wiki_en_chemistry_1797906359922_4_1797906359922",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Chemistry.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Chemistry is Scientific study of matter's behavior and properties .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.",
+    "keywords": [
+      "chemistry",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:25:59.922Z",
+    "derivedFrom": "wiki_en_chemistry_1797906359922"
+  },
+  {
+    "id": "syn_wiki_en_geography_1797908006579_0_1797908006579",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Geography?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Geography is Study of Earth's spatial information .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-o",
+    "keywords": [
+      "geography",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:53:26.580Z",
+    "derivedFrom": "wiki_en_geography_1797908006579"
+  },
+  {
+    "id": "syn_wiki_en_geography_1797908006579_1_1797908006580",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Geography con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Geography is Study of Earth's spatial information .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-o",
+    "keywords": [
+      "geography",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:53:26.580Z",
+    "derivedFrom": "wiki_en_geography_1797908006579"
+  },
+  {
+    "id": "syn_wiki_en_geography_1797908006579_2_1797908006580",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Geography en la educación?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Geography is Study of Earth's spatial information .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-o",
+    "keywords": [
+      "geography",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:53:26.580Z",
+    "derivedFrom": "wiki_en_geography_1797908006579"
+  },
+  {
+    "id": "syn_wiki_en_geography_1797908006579_3_1797908006580",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Geography.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Geography is Study of Earth's spatial information .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-o",
+    "keywords": [
+      "geography",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:53:26.580Z",
+    "derivedFrom": "wiki_en_geography_1797908006579"
+  },
+  {
+    "id": "syn_wiki_en_geography_1797908006579_4_1797908006580",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Geography.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Geography is Study of Earth's spatial information .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-o",
+    "keywords": [
+      "geography",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:53:26.580Z",
+    "derivedFrom": "wiki_en_geography_1797908006579"
+  },
+  {
+    "id": "syn_wiki_en_history_1797908306666_0_1797908306666",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es History?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, History is Study of the past .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font",
+    "keywords": [
+      "history",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:58:26.666Z",
+    "derivedFrom": "wiki_en_history_1797908306666"
+  },
+  {
+    "id": "syn_wiki_en_history_1797908306666_1_1797908306666",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina History con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, History is Study of the past .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font",
+    "keywords": [
+      "history",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:58:26.666Z",
+    "derivedFrom": "wiki_en_history_1797908306666"
+  },
+  {
+    "id": "syn_wiki_en_history_1797908306666_2_1797908306666",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de History en la educación?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, History is Study of the past .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font",
+    "keywords": [
+      "history",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:58:26.666Z",
+    "derivedFrom": "wiki_en_history_1797908306666"
+  },
+  {
+    "id": "syn_wiki_en_history_1797908306666_3_1797908306666",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de History.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, History is Study of the past .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font",
+    "keywords": [
+      "history",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:58:26.666Z",
+    "derivedFrom": "wiki_en_history_1797908306666"
+  },
+  {
+    "id": "syn_wiki_en_history_1797908306666_4_1797908306666",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de History.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, History is Study of the past .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font",
+    "keywords": [
+      "history",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:58:26.666Z",
+    "derivedFrom": "wiki_en_history_1797908306666"
+  },
+  {
+    "id": "syn_wiki_en_language_1797906254966_0_1797906254966",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Language?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Language is Structured system of communication .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-outp",
+    "keywords": [
+      "language",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:24:14.966Z",
+    "derivedFrom": "wiki_en_language_1797906254966"
+  },
+  {
+    "id": "syn_wiki_en_language_1797906254966_1_1797906254966",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Language con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Language is Structured system of communication .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-outp",
+    "keywords": [
+      "language",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:24:14.966Z",
+    "derivedFrom": "wiki_en_language_1797906254966"
+  },
+  {
+    "id": "syn_wiki_en_language_1797906254966_2_1797906254966",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Language en la educación?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Language is Structured system of communication .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-outp",
+    "keywords": [
+      "language",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:24:14.966Z",
+    "derivedFrom": "wiki_en_language_1797906254966"
+  },
+  {
+    "id": "syn_wiki_en_language_1797906254966_3_1797906254966",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Language.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Language is Structured system of communication .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-outp",
+    "keywords": [
+      "language",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:24:14.966Z",
+    "derivedFrom": "wiki_en_language_1797906254966"
+  },
+  {
+    "id": "syn_wiki_en_language_1797906254966_4_1797906254966",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Language.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Language is Structured system of communication .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-outp",
+    "keywords": [
+      "language",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:24:14.966Z",
+    "derivedFrom": "wiki_en_language_1797906254966"
+  },
+  {
+    "id": "syn_wiki_en_mathematics_1797906961599_0_1797906961599",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Mathematics?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Mathematics is Field of knowledge .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i",
+    "keywords": [
+      "mathematics",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:36:01.599Z",
+    "derivedFrom": "wiki_en_mathematics_1797906961599"
+  },
+  {
+    "id": "syn_wiki_en_mathematics_1797906961599_1_1797906961599",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Mathematics con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Mathematics is Field of knowledge .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i",
+    "keywords": [
+      "mathematics",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:36:01.599Z",
+    "derivedFrom": "wiki_en_mathematics_1797906961599"
+  },
+  {
+    "id": "syn_wiki_en_mathematics_1797906961599_2_1797906961599",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Mathematics en la educación?",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Mathematics is Field of knowledge .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i",
+    "keywords": [
+      "mathematics",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:36:01.599Z",
+    "derivedFrom": "wiki_en_mathematics_1797906961599"
+  },
+  {
+    "id": "syn_wiki_en_mathematics_1797906961599_3_1797906961599",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Mathematics.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Mathematics is Field of knowledge .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i",
+    "keywords": [
+      "mathematics",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:36:01.599Z",
+    "derivedFrom": "wiki_en_mathematics_1797906961599"
+  },
+  {
+    "id": "syn_wiki_en_mathematics_1797906961599_4_1797906961599",
+    "subject": "General Knowledge",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Mathematics.",
+    "content": "Pregunta generada automáticamente basada en: According to Wikipedia, Mathematics is Field of knowledge .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i",
+    "keywords": [
+      "mathematics",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:36:01.599Z",
+    "derivedFrom": "wiki_en_mathematics_1797906961599"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797906661272_0_1797906661272",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Biología?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:31:01.272Z",
+    "derivedFrom": "wiki_es_biología_1797906661272"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797906661272_1_1797906661272",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Biología con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:31:01.272Z",
+    "derivedFrom": "wiki_es_biología_1797906661272"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797906661272_2_1797906661272",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Biología en la educación?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:31:01.272Z",
+    "derivedFrom": "wiki_es_biología_1797906661272"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797906661272_3_1797906661273",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Biología.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:31:01.273Z",
+    "derivedFrom": "wiki_es_biología_1797906661272"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797906661272_4_1797906661273",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Biología.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:31:01.273Z",
+    "derivedFrom": "wiki_es_biología_1797906661272"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797908606369_0_1797908606369",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Biología?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T03:03:26.369Z",
+    "derivedFrom": "wiki_es_biología_1797908606369"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797908606369_1_1797908606369",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Biología con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T03:03:26.369Z",
+    "derivedFrom": "wiki_es_biología_1797908606369"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797908606369_2_1797908606369",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Biología en la educación?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T03:03:26.369Z",
+    "derivedFrom": "wiki_es_biología_1797908606369"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797908606369_3_1797908606369",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Biología.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T03:03:26.369Z",
+    "derivedFrom": "wiki_es_biología_1797908606369"
+  },
+  {
+    "id": "syn_wiki_es_biología_1797908606369_4_1797908606369",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Biología.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:10",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T03:03:26.369Z",
+    "derivedFrom": "wiki_es_biología_1797908606369"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907406115_0_1797907406116",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Lengua?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:43:26.116Z",
+    "derivedFrom": "wiki_es_lengua_1797907406115"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907406115_1_1797907406116",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Lengua con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:43:26.116Z",
+    "derivedFrom": "wiki_es_lengua_1797907406115"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907406115_2_1797907406116",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Lengua en la educación?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:43:26.116Z",
+    "derivedFrom": "wiki_es_lengua_1797907406115"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907406115_3_1797907406116",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Lengua.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:43:26.116Z",
+    "derivedFrom": "wiki_es_lengua_1797907406115"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907406115_4_1797907406116",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Lengua.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:43:26.116Z",
+    "derivedFrom": "wiki_es_lengua_1797907406115"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907706135_0_1797907706135",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Lengua?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:48:26.135Z",
+    "derivedFrom": "wiki_es_lengua_1797907706135"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907706135_1_1797907706135",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Lengua con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:48:26.135Z",
+    "derivedFrom": "wiki_es_lengua_1797907706135"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907706135_2_1797907706135",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Lengua en la educación?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:48:26.135Z",
+    "derivedFrom": "wiki_es_lengua_1797907706135"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907706135_3_1797907706135",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Lengua.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:48:26.135Z",
+    "derivedFrom": "wiki_es_lengua_1797907706135"
+  },
+  {
+    "id": "syn_wiki_es_lengua_1797907706135_4_1797907706135",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Lengua.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interi",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:48:26.135Z",
+    "derivedFrom": "wiki_es_lengua_1797907706135"
+  },
+  {
+    "id": "syn_wiki_es_matemáticas_1797907105213_0_1797907105213",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Qué es Matemáticas?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Matemática es El papiro egipcio de Ahmes Margarita philosophica (literalmente, «perla filosófica»): en este grabado de 1508 de Gregor Reisch , monje cartujo, humanista y polígrafo ale",
+    "keywords": [
+      "matemática",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:38:25.213Z",
+    "derivedFrom": "wiki_es_matemáticas_1797907105213"
+  },
+  {
+    "id": "syn_wiki_es_matemáticas_1797907105213_1_1797907105213",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Defina Matemáticas con sus propias palabras.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Matemática es El papiro egipcio de Ahmes Margarita philosophica (literalmente, «perla filosófica»): en este grabado de 1508 de Gregor Reisch , monje cartujo, humanista y polígrafo ale",
+    "keywords": [
+      "matemática",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:38:25.213Z",
+    "derivedFrom": "wiki_es_matemáticas_1797907105213"
+  },
+  {
+    "id": "syn_wiki_es_matemáticas_1797907105213_2_1797907105213",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "¿Cuál es la importancia de Matemáticas en la educación?",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Matemática es El papiro egipcio de Ahmes Margarita philosophica (literalmente, «perla filosófica»): en este grabado de 1508 de Gregor Reisch , monje cartujo, humanista y polígrafo ale",
+    "keywords": [
+      "matemática",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:38:25.213Z",
+    "derivedFrom": "wiki_es_matemáticas_1797907105213"
+  },
+  {
+    "id": "syn_wiki_es_matemáticas_1797907105213_3_1797907105213",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Explique brevemente el concepto de Matemáticas.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Matemática es El papiro egipcio de Ahmes Margarita philosophica (literalmente, «perla filosófica»): en este grabado de 1508 de Gregor Reisch , monje cartujo, humanista y polígrafo ale",
+    "keywords": [
+      "matemática",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:38:25.213Z",
+    "derivedFrom": "wiki_es_matemáticas_1797907105213"
+  },
+  {
+    "id": "syn_wiki_es_matemáticas_1797907105213_4_1797907105213",
+    "subject": "Conocimiento General",
+    "source": "Síntesis PlanificaRD",
+    "title": "Dé un ejemplo práctico de Matemáticas.",
+    "content": "Pregunta generada automáticamente basada en: Según Wikipedia, Matemática es El papiro egipcio de Ahmes Margarita philosophica (literalmente, «perla filosófica»): en este grabado de 1508 de Gregor Reisch , monje cartujo, humanista y polígrafo ale",
+    "keywords": [
+      "matemática",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:38:25.213Z",
+    "derivedFrom": "wiki_es_matemáticas_1797907105213"
+  },
+  {
+    "id": "wiki_en_chemistry_1797906359922",
+    "subject": "General Knowledge",
+    "source": "Wikipedia EN",
+    "title": "Chemistry",
+    "content": "According to Wikipedia, Chemistry is Scientific study of matter's behavior and properties .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+.mw-empty-elt+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}} For other uses, see Chemistry (disambiguation) . \"Chemical science\" redirects here. For the journal, see Chemical Science (journal) . Not to be confused with Kemistry . .mw-parser-output .tmulti .multiimageinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:100%;box-sizing:border-box}.mw-parser-output .tmulti .tsingle{margin:1px;float:left}.mw-parser-outpu",
+    "keywords": [
+      "chemistry",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:25:59.922Z"
+  },
+  {
+    "id": "wiki_en_geography_1797908006579",
+    "subject": "General Knowledge",
+    "source": "Wikipedia EN",
+    "title": "Geography",
+    "content": "According to Wikipedia, Geography is Study of Earth's spatial information .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+.mw-empty-elt+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}} For other uses, see Geography (disambiguation) and Geo (disambiguation) . Not to be confused with Geology . Political World map using Equal Earth projection .mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist",
+    "keywords": [
+      "geography",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:53:26.579Z"
+  },
+  {
+    "id": "wiki_en_history_1797908306666",
+    "subject": "General Knowledge",
+    "source": "Wikipedia EN",
+    "title": "History",
+    "content": "According to Wikipedia, History is Study of the past .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+.mw-empty-elt+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}} This article is about the academic discipline. For a general history of human beings, see Human history . For a general history of Earth, see History of Earth . For other uses, see History (disambiguation) . .mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.in",
+    "keywords": [
+      "history",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:58:26.666Z"
+  },
+  {
+    "id": "wiki_en_language_1797906254966",
+    "subject": "General Knowledge",
+    "source": "Wikipedia EN",
+    "title": "Language",
+    "content": "According to Wikipedia, Language is Structured system of communication .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+.mw-empty-elt+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}} This article is about human language in general. For other uses, see Language (disambiguation) . .mw-parser-output .tmulti .multiimageinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:100%;box-sizing:border-box}.mw-parser-output .tmulti .tsingle{margin:1px;float:left}.mw-parser-output .tmulti .theader{clear:both;font-weight:bold;text-align:center;align-self:center;backgro",
+    "keywords": [
+      "language",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:24:14.966Z"
+  },
+  {
+    "id": "wiki_en_mathematics_1797906961599",
+    "subject": "General Knowledge",
+    "source": "Wikipedia EN",
+    "title": "Mathematics",
+    "content": "According to Wikipedia, Mathematics is Field of knowledge .mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+.mw-empty-elt+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}} \"Math\" and \"Maths\" redirect here. For other uses, see Mathematics (disambiguation) and Math (disambiguation) . Illuminated letter P at the beginning of Adelard of Bath 's translation of Euclid's Elements , which starts \" Punctum est illud cui pars non est \" ( ' A point is that which has no part ' ). &#91; 1 &#93; Geometry is shown personified as a woman, following Martianus Capella 's De nuptiis Philologiae et Mercurii . &#91; 2 &#93; Mathematics is a field of knowledge co",
+    "keywords": [
+      "mathematics",
+      "education",
+      "wikipedia"
+    ],
+    "grade": [
+      "3rd Grade",
+      "4th Grade",
+      "5th Grade"
+    ],
+    "downloadedAt": "2026-12-22T02:36:01.599Z"
+  },
+  {
+    "id": "wiki_es_biología_1797906661272",
+    "subject": "Conocimiento General",
+    "source": "Wikipedia ES",
+    "title": "Biología",
+    "content": "Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:100%;box-sizing:border-box}.mw-parser-output .tmulti .tsingle{margin:1px;float:left}.mw-parser-output .tmulti .theader{clear:both;font-weight:bold;text-align:center;align-self:center;background-color:transparent;width:100%}.mw-parser-output .tmulti .thumbcaption{background-color:transparent}.mw-parser-output .tmulti .text-align-left{text-align:left}.mw-parser-output .tmulti .text-align-right{text-align:right}.mw-parser-output .tmulti .text-align-center{text-align:center}@media all and (max-width:720px){.mw-parser-output .tmulti .thumbinner{width:100%!important;box-sizing:border-box;max-width:none!important;align-items:cente",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:31:01.272Z"
+  },
+  {
+    "id": "wiki_es_biología_1797908606369",
+    "subject": "Conocimiento General",
+    "source": "Wikipedia ES",
+    "title": "Biología",
+    "content": "Según Wikipedia, Biología es .mw-parser-output .tmulti .thumbinner{display:flex;flex-direction:column}.mw-parser-output .tmulti .trow{display:flex;flex-direction:row;clear:left;flex-wrap:wrap;width:100%;box-sizing:border-box}.mw-parser-output .tmulti .tsingle{margin:1px;float:left}.mw-parser-output .tmulti .theader{clear:both;font-weight:bold;text-align:center;align-self:center;background-color:transparent;width:100%}.mw-parser-output .tmulti .thumbcaption{background-color:transparent}.mw-parser-output .tmulti .text-align-left{text-align:left}.mw-parser-output .tmulti .text-align-right{text-align:right}.mw-parser-output .tmulti .text-align-center{text-align:center}@media all and (max-width:720px){.mw-parser-output .tmulti .thumbinner{width:100%!important;box-sizing:border-box;max-width:none!important;align-items:cente",
+    "keywords": [
+      "biología",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T03:03:26.369Z"
+  },
+  {
+    "id": "wiki_es_lengua_1797907406115",
+    "subject": "Conocimiento General",
+    "source": "Wikipedia ES",
+    "title": "Lengua",
+    "content": "Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interior de la boca. Lengua (lingüística) , sistema de comunicación verbal compuesto por un conjunto de palabras y de métodos para combinarlas. Lengua (Orden de Malta) , cada una de las divisiones geográficas y culturales en las que la Orden de Malta se organizó desde el siglo&#160; XIV hasta el XVIII . Évert Lengua (n. 1983), futbolista peruano. Pueblos lengua , dos etnias del Chaco Boreal (Paraguay), emparentadas genética y lingüísticamente. Además, puede referirse al nombre vulgar de cualquiera de las siguientes plantas: Anchusa arvensis . Anchusa azurea . Echium plantagineum . Enlaces externos [ editar ] Wikcionario tiene",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:43:26.115Z"
+  },
+  {
+    "id": "wiki_es_lengua_1797907706135",
+    "subject": "Conocimiento General",
+    "source": "Wikipedia ES",
+    "title": "Lengua",
+    "content": "Según Wikipedia, Lengua es Esta página de desambiguación enumera artículos que tienen títulos similares. Lengua puede hacer referencia a: Lengua (anatomía) , órgano muscular móvil situado en el interior de la boca. Lengua (lingüística) , sistema de comunicación verbal compuesto por un conjunto de palabras y de métodos para combinarlas. Lengua (Orden de Malta) , cada una de las divisiones geográficas y culturales en las que la Orden de Malta se organizó desde el siglo&#160; XIV hasta el XVIII . Évert Lengua (n. 1983), futbolista peruano. Pueblos lengua , dos etnias del Chaco Boreal (Paraguay), emparentadas genética y lingüísticamente. Además, puede referirse al nombre vulgar de cualquiera de las siguientes plantas: Anchusa arvensis . Anchusa azurea . Echium plantagineum . Enlaces externos [ editar ] Wikcionario tiene",
+    "keywords": [
+      "lengua",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:48:26.135Z"
+  },
+  {
+    "id": "wiki_es_matemáticas_1797907105213",
+    "subject": "Conocimiento General",
+    "source": "Wikipedia ES",
+    "title": "Matemáticas",
+    "content": "Según Wikipedia, Matemática es El papiro egipcio de Ahmes Margarita philosophica (literalmente, «perla filosófica»): en este grabado de 1508 de Gregor Reisch , monje cartujo, humanista y polígrafo alemán, se observa a Madame Aritmética instruyendo a un algorista (especialista en algoritmos) y a un abascista (especialista en el uso del ábaco), dos maneras de hacer los cálculos. Euclides (matemático griego del siglo III a. C.), representado sosteniendo un compás , según lo imaginado por Rafael Sanzio en este detalle de La escuela de Atenas . [ 1 ] &#8203; Las matemáticas o, también, la matemática [ 2 ] &#8203; [ 3 ] &#8203; [ 4 ] &#8203; (del latín mathematĭca , y a la vez del griego μαθηματικά, transliterado como mathēmatiká , derivado de μάθημα, tr. máthēma ‘lo que se comprende’) es una ciencia formal que estudia los pa",
+    "keywords": [
+      "matemática",
+      "educación",
+      "wikipedia"
+    ],
+    "grade": [
+      "3ero Primaria",
+      "4to Primaria",
+      "5to Primaria",
+      "1ero Secundaria"
+    ],
+    "downloadedAt": "2026-12-22T02:38:25.213Z"
+  }
+]
